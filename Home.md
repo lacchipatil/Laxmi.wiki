@@ -1,4 +1,4 @@
-Welcome to the Laxmi wiki!
+
 Fusermount:-
 
 Mount and unmount FUSE files
