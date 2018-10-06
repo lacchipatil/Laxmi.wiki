@@ -1,4 +1,4 @@
-
+![.a](https://github.com/lacchipatil/Laxmi/blob/master/sreenshot.JPG)
 Fusermount:-
 
 Mount and unmount FUSE files
